@@ -1,0 +1,2 @@
+[console_scripts]
+network-scanner = network_scanner.cli:main
